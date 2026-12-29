@@ -1,115 +1,31 @@
 # Dibakar Roy Sarkar
 
-**PhD Student in Scientific Machine Learning | Johns Hopkins University**  
+I'm a PhD student in Civil and Systems Engineering at Johns Hopkins University, advised by Dr. Somdatta Goswami. I build neural operators, which are fast models that stand in for slow PDE solvers. I use them to control physical systems and to recover unknown physics from a few measurements.
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dibakar-roy-sarkar/)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:droysar1@jh.edu)
-[![Google Scholar](https://img.shields.io/badge/-Google%20Scholar-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=Sz4nHdYAAAAJ&hl=en)
+Right now I'm working on fluid injection in enhanced geothermal systems and liquid cooling in data centers.
 
----
+[Website](https://roydibs.github.io/portfolio/) · [Google Scholar](https://scholar.google.com/citations?user=Sz4nHdYAAAAJ) · [CV](https://roydibs.github.io/portfolio/assets/pdf/Dibakar_Roy_Sarkar_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/dibakar-roy-sarkar/) · [droysar1@jh.edu](mailto:droysar1@jh.edu)
 
-## GitHub Activity & Contributions
+<img src="https://roydibs.github.io/portfolio/assets/media/fkpp_control.gif" width="520" alt="A learned controller steering the FKPP equation toward a target profile">
 
-<div align="center">
+*A learned controller steering a reaction-diffusion equation (FKPP) toward a target profile. From the CDC 2026 paper below.*
 
-<!-- GitHub Stats -->
-<a href="https://github.com/roydibs">
-  <img src="https://github-readme-stats.vercel.app/api?username=roydibs&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true&t=${Date.now()}" alt="GitHub Stats"/>
-</a>
+## Papers with code
 
-<!-- Top Languages -->
-<a href="https://github.com/roydibs">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roydibs&layout=compact&theme=default&hide_border=true&t=${Date.now()}" alt="Top Languages"/>
-</a>
+| What it does | Paper | Code |
+|---|---|---|
+| Control policies that keep working when the number of sensors and actuators changes | [CINOC, ICML 2026](https://proceedings.mlr.press/v306/zanotta26a.html) | [CINOC](https://github.com/SOLARIS-JHU/CINOC) |
+| PDE control by training a policy through a neural operator | [CDC 2026](https://arxiv.org/abs/2511.08992) | [PDEControl_DPC](https://github.com/Centrum-IntelliPhysics/PDEControl_DPC) |
+| Finding unknown terms and parameters in a PDE from sparse data | [CMAME 2026](https://doi.org/10.1016/j.cma.2026.118926) | [Hidden physics](https://github.com/Centrum-IntelliPhysics/Discovering-physics-and-system-parameters-with-DeepONet) |
+| Fast models for traumatic brain injury | [CMPB 2026](https://doi.org/10.1016/j.cmpb.2026.109398) | [Brain injury](https://github.com/Centrum-IntelliPhysics/Neural-Operator-for-Traumatic-Brain-Injury) |
+| Optimization under uncertainty, for the NASA & DNV Challenge | [ESREL 2025](https://rpsonline.com.sg/proceedings/esrel-sra-e2025/html/ESREL-SRA-E2025-P7698.html) | [2025_NASA_DNV_UQ](https://github.com/Centrum-IntelliPhysics/2025_NASA_DNV_UQ) |
+| A teaching assistant for statics and mechanics, used by 90 students | [arXiv 2026](https://arxiv.org/abs/2604.06179) | [ARIA](https://github.com/RoyDibs/ARIA_static_mechanics_app) |
 
-<!-- GitHub Streak -->
-<a href="https://github.com/roydibs">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=roydibs&theme=default&hide_border=true&t=${Date.now()}" alt="GitHub Streak"/>
-</a>
+## Also
 
-</div>
+- 1st place, [Tesseract Hackathon 2025](https://pasteurlabs.ai/insights/tesseract-hackathon-winners), with Pietro Zanotta and Honghui Zheng. That project became CINOC.
+- 5th place overall and shared 2nd in design optimization, NASA & DNV Challenge 2025 (team entry).
+- [Chishiki AI Fellow](https://www.chishiki-ai.org/awardees/) at UT Austin, 2026 to 2027.
+- Summer 2026 at Lawrence Livermore National Laboratory, working on neural operators for shapes that change over time.
 
----
-
-## About Me
-
-I am a PhD student at Johns Hopkins University specializing in **Scientific Machine Learning** with a focus on developing scalable neural architectures for solving complex physical systems and addressing inverse and control problems. My research bridges the gap between machine learning and computational physics, with applications ranging from biomedical modeling to large-scale PDE solutions.
-
-## Research Interests
-
-<div align="center">
-
-### Neural Network Training for Physics-Informed DeepONet
-<img src="NN_training.gif" width="400" alt="Physics-Informed Neural Network Training">
-
-### PDE Solution Evolution via Neural Operators  
-<img src="pde_simulation.gif" width="400" alt="Heat Equation Solution Using DeepONet">
-
-### Reinforcement Learning Control of Kuramoto-Sivashinsky PDE
-<img src="rl_control_animation.gif" width="400" alt="RL-based Control of Chaotic PDE System">
-
-
-## Research Focus
-
-<div align="left">
-🧠 **Neural Operators & Physics-Informed ML**
-- Neural operator architectures for operator learning
-- Physics-Informed Neural Networks (PINNs) 
-- Physics-Informed DeepONet for multi-physics problems
-- Graph neural networks for complex geometries
-
-🔬 **Current Research Projects**
-- **Traumatic Brain Injury Modeling**: Large-scale brain tissue simulation using neural operators
-- **High-Dimensional PDE Solving**: Scalable algorithms for complex partial differential equations
-- **Inverse Operator Learning**: Novel architectures for system parameter identification
-- **Differentiable Predictive Control**: DPC for PDE control problems
-- **Reinforcement learning**: Reinforcement learning for high dimensional control of PDE problems
-
-## Technical Expertise
-
-**Scientific Computing & ML**
-- Neural Operators (DeepONet, FNO, Graph Neural Networks)
-- Physics-Informed Neural Networks (PINNs)
-- Multi-GPU and Multi-Node Distributed Computing
-- Uncertainty Quantification & Optimization
-- Reinforcement Learning for Control
-- Differentiable predictive control
-
-**Programming & Tools**
-- **Languages**: Python, C++, MATLAB
-- **ML Frameworks**: Jax, PyTorch, scikit-learn
-- **Scientific Computing**: NumPy, SciPy, FEniCS, deal.ii
-- **Visualization**: Matplotlib, Visit
-
-## Research Impact
-
-- Developing scalable neural operator architectures for real-world engineering applications
-- Contributing to the intersection of AI and computational physics
-- Building robust uncertainty quantification frameworks for scientific applications
-- Advancing control theory through physics-informed reinforcement learning
-
----
-
-## Recent Highlights
-
-- 🏆 **5th place overall, shared 2nd in design optimization** - NASA & DNV Challenge on Optimization Under Uncertainty (2025)
-  - Utilized LightGBM ensemble for uncertainty quantification 
-  - Implemented adaptive differential evolution for robust optimization
-
-- Mentoring 3 students (undergrad, graduate and high school) in operator learning, PINNs and RAG based agent development.
-
-## Let's Connect
-
-I'm passionate about pushing the boundaries of AI in scientific computing and would love to discuss research collaborations, open source contributions, or opportunities in applied AI research.
-
-📧 **Email**: droysar1@jh.edu 
-🏛️ **Institution**: Johns Hopkins University  
-🔬 **Research Group**: Centrum IntelliPhysics
-
----
-
-<div align="center">
-
-*"Developing neural operators that make solving complex physics as scalable as processing language—enabling real-time simulation of everything from brain injuries to spacecraft dynamics."*
-
-</div>
+I mostly write Python (JAX and PyTorch), with some C++ and MATLAB, and use FEniCSx for finite elements.
