@@ -62,8 +62,8 @@ I am a PhD student at Johns Hopkins University specializing in **Scientific Mach
 - **Traumatic Brain Injury Modeling**: Large-scale brain tissue simulation using neural operators
 - **High-Dimensional PDE Solving**: Scalable algorithms for complex partial differential equations
 - **Inverse Operator Learning**: Novel architectures for system parameter identification
-- **Differential Predictive Control**: DPC for PDE control problems
-- **Reinforcement learning**: Reinforcement leanrning for high dimensional control of PDE problems
+- **Differentiable Predictive Control**: DPC for PDE control problems
+- **Reinforcement learning**: Reinforcement learning for high dimensional control of PDE problems
 
 ## Technical Expertise
 
@@ -73,10 +73,10 @@ I am a PhD student at Johns Hopkins University specializing in **Scientific Mach
 - Multi-GPU and Multi-Node Distributed Computing
 - Uncertainty Quantification & Optimization
 - Reinforcement Learning for Control
-- Differential predictive controls
+- Differentiable predictive control
 
 **Programming & Tools**
-- **Languages**: Python, MATLAB, Java
+- **Languages**: Python, C++, MATLAB
 - **ML Frameworks**: Jax, PyTorch, scikit-learn
 - **Scientific Computing**: NumPy, SciPy, FEniCS, deal.ii
 - **Visualization**: Matplotlib, Visit
@@ -92,7 +92,7 @@ I am a PhD student at Johns Hopkins University specializing in **Scientific Mach
 
 ## Recent Highlights
 
-- 🏆 **3rd Place** - NASA & DNV Challenge on Optimization Under Uncertainty (2025)
+- 🏆 **5th place overall, shared 2nd in design optimization** - NASA & DNV Challenge on Optimization Under Uncertainty (2025)
   - Utilized LightGBM ensemble for uncertainty quantification 
   - Implemented adaptive differential evolution for robust optimization
 
